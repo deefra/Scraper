@@ -1,8 +1,8 @@
 # Book scraper
 
-A small Python script that scrapes books from [Books to Scrape](https://books.toscrape.com/), a site made for practicing web scraping.
+A small Python project that scrapes books from [Books to Scrape](https://books.toscrape.com/), a site made for practicing web scraping. I'm building it to learn.
 
-It's a work in progress. Right now it goes through the first page and collects each book's title, price and availability. It doesn't print or save anything yet, so running it won't show any output.
+When you start it, it asks how many pages you want to scrape (1-50). After that you can search for a book by its full title and see its price and whether it's in stock. Capital letters don't matter.
 
 ## Running it
 
@@ -12,7 +12,10 @@ You'll need Python 3. From the project folder:
 python -m venv .venv
 .venv\Scripts\activate        # on macOS/Linux: source .venv/bin/activate
 pip install requests beautifulsoup4
-python scrape.py
+python main.py
 ```
 
-If you want to scrape more than one page, change `max_page_number` at the top of `scrape.py`.
+## Files
+
+- `main.py` has the menu and starts the program.
+- `scrape.py` does the scraping and searching.
